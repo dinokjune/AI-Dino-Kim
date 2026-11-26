@@ -1,0 +1,24 @@
+{
+  "name": "hologram-studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "세로 숏폼(1080x1920, 30fps)용 홀로그램 HUD 효과 Remotion 프로젝트",
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render",
+    "still": "remotion still",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.542",
+    "@remotion/google-fonts": "4.0.542",
+    "@remotion/paths": "4.0.542",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.542"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.8",
+    "typescript": "5.9.3"
+  }
+}
