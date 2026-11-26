@@ -125,3 +125,7 @@ pnpm run typecheck
 ## 📜 라이선스
 
 MIT License
+
+## 🎬 Hologram Studio
+
+세로 숏폼(1080×1920, 30fps) 홀로그램 HUD 효과는 [`hologram-studio/`](hologram-studio/README.md)에 있는 독립 Remotion 프로젝트입니다.
