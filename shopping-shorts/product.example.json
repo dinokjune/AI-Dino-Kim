@@ -1,0 +1,33 @@
+{
+  "name": "메디힐 에센셜 마스크팩 10/10+1매 기획 7종 골라담기",
+  "platform": "올리브영",
+  "price": {
+    "sale": "20,000원",
+    "discount": "50%",
+    "list": null
+  },
+  "confirmed_points": [
+    "11월 올영픽 표기",
+    "10매 / 10+1매 기획",
+    "7종 중 골라담기"
+  ],
+  "target": "마스크팩을 자주 쓰고 가격이 부담스러운 20~30대",
+  "demo_scenes": [
+    "마스크팩 7종을 펼쳐 놓은 장면",
+    "마스크팩을 얼굴에 붙이는 장면",
+    "계산기로 장당 가격을 계산하는 장면"
+  ],
+  "derived_numbers": [
+    "장당 2,000원 (20,000원 ÷ 10매)"
+  ],
+  "unconfirmed": [
+    "'15년 연속 1위' 표기의 기준과 출처",
+    "기획 종료일",
+    "7종 각각의 이름·성분",
+    "정가 (50% 할인 계산으로 약 40,000원 추정)"
+  ],
+  "persona_context": null,
+  "persona_confirmed": false,
+  "verified_use": false,
+  "affiliate": true
+}
