@@ -1,0 +1,5 @@
+date,video_id,product,keyword,coupang_link,views,keyword_comments,dms_sent,link_clicks,orders,commission_krw,notes
+2026-12-01,V001,샘플 상품 A,마스크,https://link.coupang.com/a/sampleA,52000,410,390,140,9,5400,샘플 데이터
+2026-12-03,V002,샘플 상품 B,배수,https://link.coupang.com/a/sampleB,18000,95,90,20,1,600,샘플 데이터
+2026-12-05,V003,샘플 상품 C,스팀,https://link.coupang.com/a/sampleC,97000,300,280,150,,,정산 대기
+2026-12-08,V004,샘플 상품 D,타일,https://link.coupang.com/a/sampleD,0,0,0,0,0,0,업로드 전
